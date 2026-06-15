@@ -1,10 +1,16 @@
-/* src/app/globals.css */
-@import "tailwindcss";
-@import "./design/theme.css";
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Inter:wght@400;500;600&display=swap');
 
-@layer base {
-  body {
-    background-color: var(--bg-primary);
-    color: var(--text-main);
-  }
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { background: #080808; color: #fff; font-family: 'Inter', sans-serif; margin: 0; overflow-x: hidden; }
+
+@keyframes floatCoin { 0% { transform: translateY(80px) rotate(0deg); opacity: 0; } 100% { transform: translateY(-100px) rotate(360deg); opacity: 0; } }
+@keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
+
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; background: #D4A000; }
+.dot.b { background: #3B82F6; }
+.dot.r { background: #EF4444; }
+.dot.p { background: #8B5CF6; }
+.dot.g { background: #22C55E; }

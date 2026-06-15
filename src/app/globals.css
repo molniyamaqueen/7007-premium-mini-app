@@ -1,39 +1,10 @@
+/* src/app/globals.css */
 @import "tailwindcss";
+@import "./design/theme.css";
 
-body {
-  background-color: #000000;
-  -webkit-tap-highlight-color: transparent;
-  user-select: none;
-  overflow-x: hidden;
-}
-
-/* Скрываем скроллбар в стиле Apple */
-::-webkit-scrollbar {
-  width: 0px;
-  background: transparent;
-}
-
-/* ПРЕМИАЛЬНЫЕ КАРТОЧКИ (Написано на чистом CSS для 100% стабильности) */
-.glass-panel {
-  background-color: rgba(255, 255, 255, 0.04);
-  backdrop-filter: blur(40px);
-  -webkit-backdrop-filter: blur(40px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-}
-
-.glass-panel-gold {
-  background: linear-gradient(to bottom right, rgba(234, 179, 8, 0.1), rgba(245, 158, 11, 0.05));
-  backdrop-filter: blur(40px);
-  -webkit-backdrop-filter: blur(40px);
-  border: 1px solid rgba(234, 179, 8, 0.2);
-  box-shadow: 0 8px 32px 0 rgba(234, 179, 8, 0.15);
-}
-
-.glass-panel-red {
-  background-color: rgba(239, 68, 68, 0.05);
-  backdrop-filter: blur(40px);
-  -webkit-backdrop-filter: blur(40px);
-  border: 1px solid rgba(239, 68, 68, 0.2);
-  box-shadow: 0 8px 32px 0 rgba(239, 68, 68, 0.1);
+@layer base {
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+  }
 }
